@@ -1,6 +1,6 @@
 Ok, so you want to explore Large Language Models(LLM's) like ChatGPT with help of greatest programming language in the world(c#)?
 
-### _Scroll till the end of the page if you just want code_
+`Scroll till the end of the page if you just want code`
 
 Let's do this!
 
