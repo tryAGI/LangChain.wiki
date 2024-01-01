@@ -10,13 +10,14 @@ You, probably, heard that ChatGPT API costs some money, but don't worry. In this
 
 Create new console application and use nuget to install these packages(dont't forget to check **_Include prerelease_**):
 
-```LangChain.Core``` - main component of LangChain
+```LangChain``` - meta package for development, it includes the Core package, OpenAI, HuggingFace and LLamaSharp providers
 
-```LangChain.Providers.HuggingFace``` - (optional) module that allows us to easily download models from HuggingFace. If you have some models already downloaded - you can skip that part.
-
-```LangChain.Providers.LLamaSharp``` - module that allows us to run models locally
-
-```LLamaSharp.Backend.Cpu``` - library that runs local models on CPU(GPU versions is also avaliable)
+You also need to install ONE of these packages for the backend if you are using the LLamaSharp provider
+```
+LLamaSharp.Backend.Cpu  # cpu for windows, linux and mac (mac metal is also supported)
+LLamaSharp.Backend.Cuda11  # cuda11 for windows and linux
+LLamaSharp.Backend.Cuda12  # cuda12 for windows and linux
+```
 
 # Preparing the model
 
