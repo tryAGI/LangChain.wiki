@@ -56,7 +56,7 @@ var sdmodel = new Automatic1111Model(
     {
         NegativePrompt = "bad quality, blured, watermark, text, naked, nsfw",
         Seed = 42, // for results repeatability
-        CFGScale = 6.0f, 
+        CfgScale = 6.0f, 
         Width = 512,
         Height = 768,
     }
