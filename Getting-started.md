@@ -4,7 +4,7 @@ Ok, so you want to explore Large Language Models(LLM's) like ChatGPT with help o
 
 Let's do this!
 
-You, probably, heard that ChatGPT API costs some money, but don't worry. In this example we will use so called local models. You can think of it as a smaller version of ChatGPT that can run on your computer. **Even without graphics card!!!!** And completly for free!
+You, probably, heard that ChatGPT API costs some money, but don't worry. In this example we will use so called local models. You can think of it as a smaller version of ChatGPT that can run on your computer. **Even without graphics card!!!!** And completly free!
 
 # Installation
 
