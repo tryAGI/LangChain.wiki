@@ -41,7 +41,7 @@ Lets prepare our embeddings:
 ```csharp
 // prepare OpenAI embedding model
 var apiKey = Environment.GetEnvironmentVariable("OPENAI_API_KEY");
-var embeddings = new OpenAiModel(apiKey, "text-embedding-ada-002");
+var embeddings = new Gpt35TurboModel(apiKey);
 ```
 You can assing your API key directly in code insted of environment variable.
 
