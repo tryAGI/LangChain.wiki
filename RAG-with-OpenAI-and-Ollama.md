@@ -6,7 +6,7 @@ So you are ready for the, probably, most hyped scenario of LLM usage - ask quest
 The principle is actually quite simple:
 - Take your document and split it into small pieces of text
 - Convert every piece into array(or vector for additional coolness) using LLM's embeddings. Each vector will represent the main idea of text piece it generated from. You also may want to save these pairs of vectors and pieces somewhere to use later.
-- Convert quesction you want to ask into similar vector using the same LLM's embeddings.
+- Convert question you want to ask into similar vector using the same LLM's embeddings.
 - Find several text pieces that are closest to your question using Euclidean distance.
 - Ask LLM to answer your question using text pieces you just found
 - ???
