@@ -158,7 +158,7 @@ As you can see, every piece of context is mentioning unicorn blood. In the first
 
 Now go and try to ask your own questions!)
 
-# Colmplete code
+# Complete code
 
 ```csharp
 using LangChain.Base;
