@@ -22,6 +22,8 @@ So this time we will use OpenAI API to generate embeddings. So you woul need [Op
 
 It costed me around 1 cent to generate embeddings for the entire book.
 
+**_If you know a way to generate good embeddings with local models - please, let us know in our discord_**
+
 # Setup
 Create new console app and add nuget packages(dont forget prerelease checkbox):
 ```
