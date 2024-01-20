@@ -64,7 +64,7 @@ We would be able to see what model gets and what generates.
 
 # Preparing source
 
-Also straight forward:
+Also straight forward(I used this [pdf](https://canonburyprimaryschool.co.uk/wp-content/uploads/2016/01/Joanne-K.-Rowling-Harry-Potter-Book-1-Harry-Potter-and-the-Philosophers-Stone-EnglishOnlineClub.com_.pdf)):
 ```csharp
 
 PdfPigPdfSource pdfSource = new PdfPigPdfSource("Harry-Potter-Book-1.pdf");
