@@ -1,7 +1,8 @@
 To use models like GPT-3.5 or GPT-4 you would need OpenAI api key and model name.
 ```csharp
+using LangChain.Providers.OpenAI;
 using static LangChain.Chains.Chain; // to make chain links smaller
-// ...
+
 var model = new OpenAiModel("your_openAI_key", "gpt-3.5-turbo");
 
 var chain =
@@ -17,6 +18,9 @@ Console.WriteLine(result);
 
 So the code can be made even smaller:
 ```csharp
+using LangChain.Providers.OpenAI;
+using static LangChain.Chains.Chain;
+
 var model = new Gpt35TurboModel(key);
 
 var chain =
