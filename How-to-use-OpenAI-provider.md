@@ -9,7 +9,8 @@ var chain =
      |LLM(model,inputKey:"request",outputKey:"text"); // get text from context variable `request`, pass it to the model and put result into `text`
 
 var result = await chain.Run("text");                 // execute chain and get `text` context variable
-Console.WriteLine(result); // Hello! How can I assist you today?
+Console.WriteLine(result);
+// Hello! How can I assist you today?
 ```
 
 `inputKey` and `outputKey` here is more for understanding of what goes where. They have default values and can be omitted. Also there is classes like `Gpt35TurboModel` for simplicity.
