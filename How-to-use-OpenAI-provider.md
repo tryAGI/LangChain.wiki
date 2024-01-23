@@ -21,7 +21,7 @@ So the code can be made even smaller:
 using LangChain.Providers.OpenAI;
 using static LangChain.Chains.Chain;
 
-var model = new Gpt35TurboModel(key);
+var model = new Gpt35TurboModel("your_openAI_key");
 
 var chain =
     Set("Hello!")
