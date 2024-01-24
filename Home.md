@@ -6,6 +6,7 @@ Some interesting tutorials:
 
 Beginner level:
 - [[How to use OpenAI provider]]
+- [[Building a chat with OpenAI API]]
 
 Advanced level:
 - [[Image generation with Ollama and Stable Diffusion]]
