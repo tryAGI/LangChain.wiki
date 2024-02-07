@@ -77,7 +77,7 @@ var model = new OllamaLanguageModelInstruction("mistral:latest",
 
 
 // create a google search tool
-var searchTool = new GoogleCustomSearchTool(key: "<your key>",cx: "{your cx}",resultsLimit:1);
+var searchTool = new GoogleCustomSearchTool(key: "<your key>",cx: "<your cx>",resultsLimit:1);
 
 // chain
 var chain =
