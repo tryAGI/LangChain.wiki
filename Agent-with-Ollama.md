@@ -1,6 +1,6 @@
 # Introduction
 By nature LLM's are restricted to text generation. So there is no access to internet, your computer files or your inner network to do something usefull.
-Usually information that you can ask about is limited by LLM's learning date. Everuthing that occured after this date is a mistery for it.
+Usually information that you can ask about is limited by LLM's learning date. Everything that occured after this date is a mistery for it.
 
 It's easy to check.
 You would need these packages:
