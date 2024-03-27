@@ -1,6 +1,7 @@
 # Welcome to the crew
 
 Crew is a combination of different agents with different set of skills. This is usefull when making big and capable systems. Since one agent can't do everything, the crew approach allows to distribure load across different agents.
+
 Even if you are not building a complex system you can apply the crew approach to local models. Since they are quite limited they are not able to perform more than one or two tasks sucessfully.
 
 ## The task
