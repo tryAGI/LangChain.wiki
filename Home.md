@@ -12,4 +12,4 @@ Advanced level:
 - [[Image generation with Ollama and Stable Diffusion]]
 - [[RAG with OpenAI and Ollama]]
 - [[Agent with Ollama]]
-
+- [[Checking internet speed with Crew and Ollama]]
