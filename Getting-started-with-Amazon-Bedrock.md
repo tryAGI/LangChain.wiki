@@ -45,19 +45,19 @@ aws sts get-caller-identity
 
 # Configure Amazon Bedrock Provider
 You can configure the Bedrock provider one of three ways.  
-1. You can use declare an empty Bedrock constructor:
+#### Option 1. You can use declare an empty Bedrock constructor:
 ```
 var provider = new BedrockProvider();
 ```
 This configuration assumes you've defined an AWS Profile and have set it up on your local computer and you're default Region Endpoint is USEast-1.
 
-2. You can pass the Bedrock provider with a Region parameter.
+#### Option 2. You can pass the Bedrock provider with a Region parameter.
 ```
 var provider = new BedrockProvider(RegionEndpoint.USWest2);
 ```
 This configuration configures your provider to use the specified AWS Region.
 
-3. Finally, you can configure the Bedrock provider with a AWS Access Key ID and Secret Access Key parameters.
+#### Option 3. Finally, you can configure the Bedrock provider with a AWS Access Key ID and Secret Access Key parameters.
 ```
 var accessKeyId = Environment.GetEnvironmentVariable("AWS_ACCESSKEYID");
 var secretAccessKey = Environment.GetEnvironmentVariable("AWS_SECRETACCESSKEY");
