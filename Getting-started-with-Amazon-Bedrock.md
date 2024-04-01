@@ -55,7 +55,7 @@ This configuration assumes you've defined an AWS Profile and have set it up on y
 ```
 var provider = new BedrockProvider(RegionEndpoint.USWest2);
 ```
-This configuration configures your provides to use the specified AWS Region.
+This configuration configures your provider to use the specified AWS Region.
 
 3. Finally, you can configure the Bedrock provider with a AWS Access Key ID and Secret Access Key parameters.
 ```
