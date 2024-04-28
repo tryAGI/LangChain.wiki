@@ -6,7 +6,7 @@ This tutorial will help you setup a RAG (retrieval-augmented generation) applica
 The principle behind RAG is simple.
 
 First, you index the documents of interest:
-- Split your document into smaller text snippets or chunkss
+- Split your document into smaller text snippets or chunks
 - Generate an embedding for each chunk.  An embedding is a vector (array of numbers) that encodes the semantic meaning of the text
 - Save these embeddings into a special-purpose database, which enables similarity search
 
