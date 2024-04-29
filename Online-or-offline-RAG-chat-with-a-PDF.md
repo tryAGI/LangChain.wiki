@@ -1,26 +1,25 @@
 `Scroll to the end of the page if you just want the code`
 
 # Introduction
-This tutorial will help you setup a RAG (retrieval-augmented generation) application, where you can ask questions of a PDF document.
+This tutorial will help you setup a RAG (retrieval-augmented generation) application, where you can ask questions of a PDF document, such as the book [Harry Potter and the Philosopher's Stone](https://canonburyprimaryschool.co.uk/wp-content/uploads/2016/01/Joanne-K.-Rowling-Harry-Potter-Book-1-Harry-Potter-and-the-Philosophers-Stone-EnglishOnlineClub.com_.pdf).
 
-The principle behind RAG is simple.
+# RAG
+The principle behind RAG is as follows.
 
-First, you index the documents of interest:
+First, you index the documents of interest.
 - Split your document into smaller text snippets or chunks
 - Generate an embedding for each chunk.  An embedding is a vector (array of numbers) that encodes the semantic meaning of the text
 - Save these embeddings into a special-purpose database, which enables similarity search
 
-Second, you ask your question:
+Second, you ask your question.
 - Generate an embedding for the question text
 - Perform a similarity search in your database using that embedding, which will return chunks that are semantically related to the question
 - Pass the chunks and the question to the LLM, along with other prompt text for guidance
 - Receive a nicely-worded response from the LLM that hopefully answers the question
 - PROFIT!
 
-In this tutorial we will try to ask questions about the book [Harry Potter and the Philosopher's Stone](https://canonburyprimaryschool.co.uk/wp-content/uploads/2016/01/Joanne-K.-Rowling-Harry-Potter-Book-1-Harry-Potter-and-the-Philosophers-Stone-EnglishOnlineClub.com_.pdf).
-
 # Project
-Create a new console application and add the following nuget packages.  (Use the pre-release checkbox.)
+To get started, create a new console application and add the following nuget packages.  (Use the pre-release checkbox.)
 ```
 LangChain
 LangChain.Providers.Ollama
