@@ -10,6 +10,6 @@ Beginner level:
 
 Advanced level:
 - [[Image generation with Ollama and Stable Diffusion]]
-- [[RAG with OpenAI and Ollama]]
+- [[Online or offline RAG chat with a PDF]]
 - [[Agent with Ollama]]
 - [[Checking internet speed with Crew and Ollama]]
